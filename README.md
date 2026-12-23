@@ -10,10 +10,16 @@ Open a terminal in the project root folder (assignment2-playlist) and run:
 javac -d out src/*.java
 java -cp out Main
 java -cp out LabTests
-Screenshots
-Main output: docs/screenshots/main.png
+## Screenshots
 
-LabTests output: docs/screenshots/tests.png
+### Main Program Output
+
+![Main output](docs/screenshots/main.png)
+
+### Lab Tests
+
+![LabTests output](docs/screenshots/tests.png)
+
 
 Reflections
 Why getArtist() can return the object itself, while getSongs() must return a new array:

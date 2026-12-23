@@ -53,7 +53,7 @@ public class Song {
     @Override
     public String toString() {
         return String.format(
-                "%s — %s [%s] | plays: %d, likes: %d",
+                "%s - %s [%s] | plays: %d, likes: %d",
                 title, artist.getName(), duration(), plays, likes
         );
     }
