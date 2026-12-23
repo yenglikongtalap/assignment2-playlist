@@ -7,7 +7,6 @@ This project implements the core logic of a small music application in Java. It 
 ## How to Compile and Run
 Open a terminal in the project root folder (assignment2-playlist) and run:
 
-```bash
 javac -d out src/*.java
 java -cp out Main
 java -cp out LabTests
